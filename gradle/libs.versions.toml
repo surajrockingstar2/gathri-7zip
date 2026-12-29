@@ -1,0 +1,9 @@
+[versions]
+agp = "9.5.3"
+sevenzipjbinding = "26.06-2.4"
+
+[libraries]
+sevenzipjbinding = { module = "net.sf.sevenzipjbinding:sevenzipjbinding", version.ref = "sevenzipjbinding" }
+
+[plugins]
+android-library = { id = "com.android.library", version.ref = "agp" }

@@ -1,0 +1,7 @@
+.gradle/
+/build/
+/sevenzip/build/
+.kotlin/
+local.properties
+.idea/
+.cxx/
